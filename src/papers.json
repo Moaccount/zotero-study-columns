@@ -1,0 +1,218 @@
+[
+  {
+    "doi": "10.1257/aer.106.7.1577",
+    "title": "Behavioral Economics: Past, Present, and Future",
+    "cn": "行为经济学的过去、现在与未来",
+    "domain": "行为经济学综述",
+    "keywords": "理性人假设、有限理性、心理账户",
+    "method": "历史回顾、文献综述",
+    "level": "入门"
+  },
+  {
+    "doi": "10.1126/science.185.4157.1124",
+    "title": "Judgment under Uncertainty: Heuristics and Biases",
+    "cn": "不确定性下的判断：启发式方法与偏差",
+    "domain": "判断与决策",
+    "keywords": "代表性、可得性、锚定与调整",
+    "method": "判断实验、研究综述",
+    "level": "入门"
+  },
+  {
+    "doi": "10.1126/science.7455683",
+    "title": "The Framing of Decisions and the Psychology of Choice",
+    "cn": "决策框架与选择心理学",
+    "domain": "风险决策",
+    "keywords": "框架效应、偏好反转、风险态度",
+    "method": "选择实验",
+    "level": "入门"
+  },
+  {
+    "doi": "10.2307/1914185",
+    "title": "Prospect Theory: An Analysis of Decision under Risk",
+    "cn": "前景理论：风险决策分析",
+    "domain": "风险决策",
+    "keywords": "前景理论、损失厌恶、决策权重",
+    "method": "选择实验、理论建模",
+    "level": "经典"
+  },
+  {
+    "doi": "10.1086/261737",
+    "title": "Experimental Tests of the Endowment Effect and the Coase Theorem",
+    "cn": "禀赋效应与科斯定理的实验检验",
+    "domain": "行为微观经济学",
+    "keywords": "禀赋效应、损失厌恶、科斯定理",
+    "method": "市场实验",
+    "level": "经典"
+  },
+  {
+    "doi": "10.1257/0002828054201387",
+    "title": "The Willingness to Pay–Willingness to Accept Gap, the “Endowment Effect,” Subject Misconceptions, and Experimental Procedures for Eliciting Valuations",
+    "cn": "支付意愿与受偿意愿之差：禀赋效应、被试误解与估值实验程序",
+    "domain": "实验经济学",
+    "keywords": "支付意愿、受偿意愿、估值机制",
+    "method": "实验室实验、方法检验",
+    "level": "进阶"
+  },
+  {
+    "doi": "10.1257/aer.89.1.103",
+    "title": "Doing It Now or Later",
+    "cn": "现在做还是以后做",
+    "domain": "跨期决策",
+    "keywords": "当下偏好、拖延、自我控制",
+    "method": "动态决策模型",
+    "level": "进阶"
+  },
+  {
+    "doi": "10.1162/qjec.2006.121.2.635",
+    "title": "Tying Odysseus to the Mast: Evidence From a Commitment Savings Product in the Philippines",
+    "cn": "把奥德修斯绑在桅杆上：来自菲律宾承诺储蓄产品的证据",
+    "domain": "行为金融、发展经济学",
+    "keywords": "承诺储蓄、自我控制、时间偏好",
+    "method": "随机对照试验",
+    "level": "经典"
+  },
+  {
+    "doi": "10.1016/0167-2681(82)90011-7",
+    "title": "An Experimental Analysis of Ultimatum Bargaining",
+    "cn": "最后通牒谈判的实验分析",
+    "domain": "社会偏好",
+    "keywords": "最后通牒博弈、公平、议价行为",
+    "method": "实验博弈",
+    "level": "入门"
+  },
+  {
+    "doi": "10.1162/003355399556151",
+    "title": "A Theory of Fairness, Competition, and Cooperation",
+    "cn": "公平、竞争与合作理论",
+    "domain": "社会偏好",
+    "keywords": "不平等厌恶、公平、竞争与合作",
+    "method": "博弈论、理论建模",
+    "level": "进阶"
+  },
+  {
+    "doi": "10.1162/003355302760193904",
+    "title": "Understanding Social Preferences with Simple Tests",
+    "cn": "用简单实验理解社会偏好",
+    "domain": "社会偏好",
+    "keywords": "互惠、效率偏好、社会福利",
+    "method": "分配实验、模型比较",
+    "level": "进阶"
+  },
+  {
+    "doi": "10.1093/qje/qjr050",
+    "title": "Testing for Altruism and Social Pressure in Charitable Giving",
+    "cn": "慈善捐赠中的利他动机与社会压力检验",
+    "domain": "行为公共经济学",
+    "keywords": "慈善捐赠、利他主义、社会压力",
+    "method": "现场实验、结构估计",
+    "level": "进阶"
+  },
+  {
+    "doi": "10.1257/aer.99.4.1145",
+    "title": "Salience and Taxation: Theory and Evidence",
+    "cn": "税收显著性：理论与证据",
+    "domain": "行为公共经济学",
+    "keywords": "税收显著性、有限注意、税负归宿",
+    "method": "现场实验、准实验、理论建模",
+    "level": "进阶"
+  },
+  {
+    "doi": "10.1162/003355301753265543",
+    "title": "The Power of Suggestion: Inertia in 401(k) Participation and Savings Behavior",
+    "cn": "建议的力量：美国 401(k) 计划参与和储蓄行为中的惯性",
+    "domain": "行为金融",
+    "keywords": "默认选项、惯性、退休储蓄",
+    "method": "制度变化、队列比较",
+    "level": "经典"
+  },
+  {
+    "doi": "10.3386/w32828",
+    "title": "Smaller than We Thought? The Effect of Automatic Savings Policies",
+    "cn": "效果比预想的小吗？自动储蓄政策的影响",
+    "domain": "行为金融",
+    "keywords": "自动加入、自动加缴、长期储蓄",
+    "method": "管理数据分析、情景模拟",
+    "level": "前沿"
+  },
+  {
+    "doi": "10.3982/ECTA18709",
+    "title": "RCTs to Scale: Comprehensive Evidence From Two Nudge Units",
+    "cn": "随机对照试验走向规模化：来自两个助推团队的综合证据",
+    "domain": "行为公共政策",
+    "keywords": "助推、规模化、发表偏倚",
+    "method": "随机试验汇总、元分析",
+    "level": "前沿"
+  },
+  {
+    "doi": "10.1257/jel.47.2.315",
+    "title": "Psychology and Economics: Evidence from the Field",
+    "cn": "心理学与经济学：来自现实场景的证据",
+    "domain": "行为经济学综述",
+    "keywords": "非标准偏好、信念偏差、决策过程",
+    "method": "文献综述",
+    "level": "入门"
+  },
+  {
+    "doi": "10.1002/(SICI)1099-0771(199909)12:3<183::AID-BDM318>3.0.CO;2-F",
+    "title": "Mental Accounting Matters",
+    "cn": "心理账户为何重要",
+    "domain": "消费者行为",
+    "keywords": "心理账户、货币可替代性、选择框定",
+    "method": "理论分析、文献综述",
+    "level": "经典"
+  },
+  {
+    "doi": "10.1257/jep.27.1.173",
+    "title": "Thirty Years of Prospect Theory in Economics: A Review and Assessment",
+    "cn": "前景理论在经济学中的三十年：回顾与评估",
+    "domain": "风险决策、行为金融",
+    "keywords": "前景理论、参照依赖、概率加权",
+    "method": "文献综述",
+    "level": "入门"
+  },
+  {
+    "doi": "10.1093/qje/121.4.1133",
+    "title": "A Model of Reference-Dependent Preferences",
+    "cn": "参照依赖偏好模型",
+    "domain": "行为微观经济学",
+    "keywords": "参照依赖、损失厌恶、个人均衡",
+    "method": "理论建模",
+    "level": "进阶"
+  },
+  {
+    "doi": "10.1093/qje/qjv020",
+    "title": "Working over Time: Dynamic Inconsistency in Real Effort Tasks",
+    "cn": "跨期工作安排：真实努力任务中的动态不一致性",
+    "domain": "跨期决策",
+    "keywords": "时间不一致、真实努力、承诺需求",
+    "method": "纵向实验、参数估计",
+    "level": "进阶"
+  },
+  {
+    "doi": "10.1257/aer.90.4.980",
+    "title": "Cooperation and Punishment in Public Goods Experiments",
+    "cn": "公共品实验中的合作与惩罚",
+    "domain": "社会偏好",
+    "keywords": "公共品、搭便车、惩罚与合作",
+    "method": "公共品博弈实验",
+    "level": "经典"
+  },
+  {
+    "doi": "10.1126/science.add9884",
+    "title": "Reducing single-use cutlery with green nudges: Evidence from China’s food-delivery industry",
+    "cn": "用绿色助推减少一次性餐具：来自中国外卖行业的证据",
+    "domain": "行为环境经济学",
+    "keywords": "绿色助推、默认选项、一次性餐具",
+    "method": "平台数据分析、准实验",
+    "level": "前沿"
+  },
+  {
+    "doi": "10.1257/app.20170328",
+    "title": "The Welfare Effects of Nudges: A Case Study of Energy Use Social Comparisons",
+    "cn": "助推的福利效应：家庭能源使用社会比较案例研究",
+    "domain": "行为福利经济学",
+    "keywords": "助推、社会比较、福利评价",
+    "method": "现场实验、福利分析",
+    "level": "进阶"
+  }
+]

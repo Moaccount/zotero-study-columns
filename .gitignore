@@ -1,0 +1,18 @@
+# Only publish explicitly maintained plugin sources and documentation.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/LICENSE
+!/使用说明.md
+!/build.py
+!/verify.js
+!/smoke.js
+!/smoke.py
+!/test_llm.py
+!/src/
+/src/*
+!/src/classify.js
+!/src/llm.js
+!/src/plugin.js
+!/src/papers.json
